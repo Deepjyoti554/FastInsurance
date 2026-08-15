@@ -1,5 +1,7 @@
 # FastInsurance
 This is an Insurance Management App through which Insurer can create policies and customer claim your Insurance 
+
+
                          ┌─────────────────────────┐
                          │       INSUREFLOW        │
                          │ Insurance Management App│
