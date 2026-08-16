@@ -1,6 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { User } from '../models/user';
+import { Observable } from 'rxjs';
 
 @Injectable({
   providedIn: 'root',
@@ -8,15 +9,9 @@ import { User } from '../models/user';
 export class Auth {
   http = inject(HttpClient);
 
-  authorizeUser(user: any) {
-    this.http.post<any>("", user).subscribe({
-      next: (response) => {
-        alert("Login Successful")
-      },
+  url: string = "https://localhost:7234/api/User/GetUsers";
 
-      error: (error) => {
-        alert(error)
-      }
-    })
+  getAllUsers(): Observable<User[]> {
+    return this.http.get<User[]>(this.url);
   }
 }

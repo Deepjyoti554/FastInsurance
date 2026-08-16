@@ -192,7 +192,7 @@
 
             <!-- Login Form -->
 
-            <form class="login-form" formGroup="loginForm">
+            <form class="login-form" [formGroup]="loginForm">
 
                 <!-- Email -->
 
@@ -261,7 +261,7 @@
 
 
                         <!-- Connect this to your Angular togglePassword() -->
-                        <button type="button" class="password-toggle" aria-label="Show password" (click)="onLogin()">
+                        <button type="button" class="password-toggle" aria-label="Show password">
 
                             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 
@@ -299,7 +299,7 @@
 
                 <!-- Login -->
 
-                <button type="submit" class="login-button">
+                <button type="button" class="login-button" (click)="onLogin()">
 
                     <span>Sign in to InsureFlow</span>
 

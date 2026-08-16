@@ -2,5 +2,7 @@ export interface User {
     id: number;
     name: string;
     email: string;
-    role: 'Provider' | 'Customer';
+    password: string;
+    role: 'Insurer' | 'Customer';
+    createdAt: Date;
 }
