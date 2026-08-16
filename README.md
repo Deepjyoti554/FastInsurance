@@ -1,2 +1,66 @@
 # FastInsurance
-This is an insurance portal through which you can claim your Insurance 
+This is an Insurance Management App through which Insurer can create policies and customer claim your Insurance 
+
+
+                         ┌─────────────────────────┐
+                         │       INSUREFLOW        │
+                         │ Insurance Management App│
+                         └────────────┬────────────┘
+                                      │
+                     ┌────────────────┴────────────────┐
+                     │                                 │
+                     ▼                                 ▼
+            ┌─────────────────┐              ┌─────────────────┐
+            │ INSURANCE       │              │    CUSTOMER     │
+            │ PROVIDER        │              │                 │
+            └────────┬────────┘              └────────┬────────┘
+                     │                                │
+                     ▼                                ▼
+             ┌───────────────┐                 ┌───────────────┐
+             │ Provider      │                 │ Customer      │
+             │ Dashboard     │                 │ Dashboard     │
+             └───────┬───────┘                 └───────┬───────┘
+                     │                                 │
+            ┌────────┴─────────┐             ┌─────────┴─────────┐
+            │                  │             │                   │
+            ▼                  ▼             ▼                   ▼
+       ┌──────────┐       ┌──────────┐  ┌──────────┐       ┌──────────┐
+       │ Policies │       │  Claims  │  │ Policies │       │  Claims  │
+       └────┬─────┘       └────┬─────┘  └────┬─────┘       └────┬─────┘
+            │                  │             │                    │
+            │ Create/Edit/     │ Review      │ View               │ Submit
+            │ Delete           │ Approve     │                    │ Track
+            │                  │ Reject      │                    │
+            └──────────────────┴─────────────┴────────────────────┘
+                                      │
+                                      ▼
+                            ┌──────────────────┐
+                            │  ANGULAR 20 UI   │
+                            └────────┬─────────┘
+                                     │
+                               HTTP + JSON
+                                     │
+                                     ▼
+                         ┌────────────────────────┐
+                         │ ASP.NET CORE .NET 10   │
+                         │       WEB API          │
+                         └────────────┬───────────┘
+                                      │
+                    ┌─────────────────┼─────────────────┐
+                    │                 │                 │
+                    ▼                 ▼                 ▼
+              ┌──────────┐      ┌──────────┐     ┌────────────┐
+              │   Auth   │      │ Policies │     │   Claims   │
+              │   API    │      │   API    │     │    API     │
+              └────┬─────┘      └────┬─────┘     └─────┬──────┘
+                   │                 │                 │
+                   └─────────────────┼─────────────────┘
+                                     ▼
+                              ┌──────────────┐
+                              │ EF CORE 10   │
+                              └──────┬───────┘
+                                     │
+                                     ▼
+                              ┌──────────────┐
+                              │ SQL SERVER   │
+                              └──────────────┘
